@@ -12,6 +12,7 @@ html,body {
 :root{
     /* Background colors */
     --bc-primary-color: #0c0c0c;
+    --bc-fill-color: #fdfdfc;
 
     /* Text colors */
     --text-primary-color: #f0f0f0;
@@ -56,7 +57,7 @@ section{
 section .infos{
     width: 100%;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
 }
 
 .info{
@@ -68,4 +69,17 @@ section .infos{
 .board{
     border: 1px solid var(--border-primary-color);
     flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(50px, 1fr));
+}
+
+.block{
+    /* width: 30px;
+    height: 30px; */
+    border: 1px solid var(--border-primary-color);
+}
+
+.fill{
+    background-color: var(--bc-fill-color);
 }
