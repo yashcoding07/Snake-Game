@@ -79,6 +79,7 @@ section .infos{
     /* width: 30px;
     height: 30px; */
     border: 1px solid var(--border-primary-color);
+    border-radius: 50%;
 }
 
 .fill{
@@ -87,4 +88,41 @@ section .infos{
 
 .food{
     background-color: var(--bc-food-color);
+}
+
+.modal{
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    background-color: #3f3f3f5a;
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal .start,
+.modal .game-over{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--p-lg);
+}
+
+.modal .game-over{
+    display: none;
+}
+
+.btn{
+    padding: var(--p-s) var(--p-md);
+    border-radius: var(--border-radius-s);
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
 }
